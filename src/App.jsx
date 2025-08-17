@@ -13,7 +13,7 @@ function App() {
   const renderPage = () => {
     switch (activePage) {
       case 'about':
-        return <About />;
+        return <AbFout />;
       case 'contact':
         return <Contact />;
       // case 'privacy':
